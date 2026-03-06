@@ -194,3 +194,4 @@ Project Start
 2026-03-05 - morning session 
 2026-03-05 - evening session 
 2026-03-06 - morning session 
+2026-03-06 - evening session 
