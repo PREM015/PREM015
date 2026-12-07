@@ -5,7 +5,7 @@
 
 <!-- Typing Animation  -->
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=700&color=00FFFF&center=true&vCenter=true&width=850&lines=👋+Hello+World!;I'm+PREM015+💻;Full-Stack+Developer;DevOps+%20+Cloud+Engineer;☁️Traveller+🌍+%7C+Gamer+🎮" alt="Typing Intro"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=700&color=00FFFF&center=true&vCenter=true&width=850&lines=👋+Hello+World!;I'm+PREM+💻;Full-Stack+Developer" alt="Typing Intro"/>
 </h1>
 
 <!-- Banner Image -->
@@ -17,16 +17,15 @@
 
 ### 🧑‍💻 About Me
 
-💡 Hi! I’m **PREM015**, a **Full-Stack Developer & DevOps Explorer** passionate about creating **scalable, secure, and cloud-native systems**.  
+💡 Hi! I’m **PREM015**, a **Full-Stack Developer ** passionate about creating **scalable, secure, and cloud-native systems**.  
 ⚙️ Constantly exploring **modern distributed architectures** and **cutting-edge tech stacks**.  
-🎮 A **gamer**, **traveller**, and **creator** who believes in building meaningful tech.  
+🎮 A **gamer**, **traveller**, and **creator** who believes in building meaningful tech.
 
 <p align="center">
   <img src="https://img.shields.io/badge/💻-FullStack-blueviolet?style=for-the-badge" />
   <img src="https://img.shields.io/badge/☁️-DevOps-00BFFF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/🧠-AI_&_ML-FF6B6B?style=for-the-badge" />
 
-  
 </p>
 
 ---
@@ -56,13 +55,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_API-FF6B6B?style=for-the-badge&logo=swagger&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Authentication-JWT_|_OAuth2-8A2BE2?style=for-the-badge"/>
+
+
 </p>
 
 ---
@@ -75,35 +69,18 @@
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
+
 </p>
 
 ---
 
-### ☁️ Cloud & DevOps
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux_Server-333333?style=for-the-badge&logo=linux&logoColor=yellow"/>
-  <img src="https://img.shields.io/badge/CI/CD_Automation-FF4500?style=for-the-badge&logo=githubactions&logoColor=white"/>
-</p>
-
----
 <br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iknevo/iknevo/output/snake.svg">
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/iknevo/iknevo/output/snake.svg">
 </picture>
 <br>
-
-
-
 
 ---
 
@@ -124,6 +101,7 @@
 ---
 
 ## 📊 GitHub Stats
+
 <p align="center">
   <img src="https://gh-readme-profile.vercel.app/api?username=prem015&theme=ambient-gradient&border_width=0&border_radius=0" height="180em"/>
 
@@ -139,6 +117,7 @@
 </p>
 
 ## 🏆 GitHub Trophies
+
 <p align="center">
   <img src="https://github-trophies.vercel.app/?username=prem015&theme=radical&no-frame=false&no-bg=false&margin-w=4" width="90%"/>
 </p>
@@ -152,7 +131,3 @@
     <img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="60">
   </a>
 </p>
-
-
-
-
